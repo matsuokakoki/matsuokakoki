@@ -1,9 +1,5 @@
 # Koki Matsuoka
 
-## 紹介動画
-
-https://github.com/user-attachments/assets/f47fa2dd-3efd-4cca-9b8b-dc4eefb210b1
-
 Computer Science undergraduate at Nagoya University, focused on building software and learning how to design, implement, and evaluate it well. I’m interested in software engineering, AI and LLM applications, and infrastructure, and hope to work as a software engineer in an international environment.
 
 ## Selected projects
